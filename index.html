@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kababs</title>
+
+    <!-- google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;700&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,900&family=Mulish:wght@400;500&family=Poppins:wght@300;400;500&family=Press+Start+2P&family=Roboto:wght@100;300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;700&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,900&family=Mulish:wght@400;500&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Press+Start+2P&family=Roboto:wght@100;300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Header-->
+    <section class="hero__wrapper relative section__padding">
+      <!-- ===== start navbar ==== -->
+      <nav class="nav__bar j_between flex">
+        <div class="nav__bar-logo">
+          <img src="imgs/logo.png" alt="logo" />
+        </div>
+
+        <ul class="nav__bar-links flex">
+          <li><a href="#" class="relative active">menu</a></li>
+          <li><a href="#" class="relative">about us</a></li>
+          <li><a href="#" class="relative">our specials</a></li>
+          <li><a href="#" class="relative">our locations</a></li>
+          <li><a href="#" class="relative">our cheffs</a></li>
+        </ul>
+
+        <div class="nav__bar-icons relative">
+          <img src="imgs/Union.png" alt="search icon" />
+          <img src="imgs/basket.png" alt="basket icon" />
+          <span class="flex absolute j_center">2</span>
+
+          <img src="imgs/person.png" alt="person icon" />
+        </div>
+
+        <div class="navbar__menu j_center flex">
+          <div class="navbar__menu-line"></div>
+        </div>
+      </nav>
+      <div class="container">
+        <!-- ===== start the dots in the left ==== -->
+        <div class="dots absolute">
+          <span></span>
+          <span></span>
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- ===== start hero section ==== -->
+        <section class="hero__section flex">
+          <div class="hero__section-content">
+            <p class="hero__section-content-p w__500">
+              Now taking online ordres
+            </p>
+            <h1 class="hero__section-heading relative">kababs</h1>
+            <p class="hero__section-content-sec-p w__500">
+              Restaurant style Yogurt Mint Sauce is delicious dip which is quick
+              and easy to ... This is a standard Indian mint chutney served with
+              poppadums along with mint and lemon.
+            </p>
+
+            <div class="hero__section-btns">
+              <button class="btn main__btn w__700">Add To Cart</button>
+              <button class="btn sec__btn w__700">Book a Table</button>
+            </div>
+
+            <div class="hero__section-meal flex">
+              <p class="w__700">
+                Lunch
+                <span class="w__500">1:00-03:00pm</span>
+              </p>
+
+              <p class="w__700">
+                Dinner
+                <span class="w__500">7:00-10:00pm</span>
+              </p>
+            </div>
+          </div>
+          <div class="hero__section-img">
+            <img src="imgs/hero_img.jpg" alt="banner" />
+          </div>
+        </section>
+      </div>
+    </section>
+    <!-- ======= end hero section & navbar ===== -->
+
+    <!-- ======= start popular products ===== -->
+    <section class="popular section__padding no__reapet">
+      <div class="conatiner">
+        <div class="section__heading">
+          <p class="w__700">Online Store</p>
+          <h2>Popular Products</h2>
+          <img src="imgs/Shape.png" alt="line" />
+        </div>
+
+        <div class="products__container j_center flex">
+          <div class="product">
+            <div class="product__img">
+              <img
+                src="imgs/Product-1.png"
+                class="dish"
+                alt="product"
+              />
+            </div>
+            <div class="stars">
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 6.png" alt="star" />
+            </div>
+
+            <p class="food__type w__400">Chinese</p>
+            <p class="w__700 food__name">Hot Wings</p>
+            <button class="btn main__btn w__500 popular__btn">
+              Add to Cart <span>$14.00</span>
+            </button>
+          </div>
+
+          <div class="product">
+            <div class="product__img">
+              <img
+                src="imgs/Product-2.png"
+                class="dish"
+                alt="product"
+              />
+            </div>
+            <div class="stars">
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 6.png" alt="star" />
+            </div>
+
+            <p class="food__type w__400">Indian Style</p>
+            <p class="w__700 food__name">Rice with Curry</p>
+            <button class="btn main__btn w__500 popular__btn">
+              Add to Cart <span>$22.00</span>
+            </button>
+          </div>
+
+          <div class="product">
+            <div class="product__img">
+              <img
+                src="imgs/Product-3.png"
+                class="dish"
+                alt="product"
+              />
+            </div>
+
+            <div class="stars">
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 6.png" alt="star" />
+              <img src="imgs/Star 5.png" alt="star" />
+            </div>
+
+            <p class="food__type w__400">Pakistani Style</p>
+            <p class="w__700 food__name">Chapatees</p>
+            <button class="btn main__btn w__500 popular__btn">
+              Add to Cart <span>$18.00</span>
+            </button>
+          </div>
+
+          <div class="product">
+            <div class="product__img">
+              <img
+                src="imgs/Product-4.png"
+                class="dish"
+                alt="product"
+              />
+            </div>
+            <div class="stars">
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+              <img src="imgs/Star 1.png" alt="star" />
+            </div>
+
+            <p class="food__type w__400">Western Style</p>
+            <p class="w__700 food__name">Sweetdish</p>
+            <button class="btn main__btn w__500 popular__btn">
+              Add to Cart <span>$16.00</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= end popular products ===== -->
+
+    <!-- ======= start delivery section ===== -->
+    <section class="delivery section__padding">
+      <div class="container">
+        <div class="delivery__wrapper j_even flex">
+          <div class="delivery__wrapper-left relative">
+            <div class="item active flex btn main__btn">
+              <span class="img__container j_center flex">
+                <img src="imgs/cup.png" alt="cup" />
+              </span>
+              <p class="w__600">Coffee</p>
+            </div>
+
+            <div class="item notActive flex">
+              <span class="img__container">
+                <img src="imgs/burger.png" alt="burger" />
+              </span>
+              <p class="w__600">Fast Food</p>
+            </div>
+
+            <div class="item notActive flex">
+              <span class="img__container">
+                <img src="imgs/pizza.png" alt="pizza" />
+              </span>
+              <p class="w__600">Pizza</p>
+            </div>
+
+            <div class="item notActive flex">
+              <span class="img__container">
+                <img src="imgs/cooking.jpg" alt="cooking" />
+              </span>
+              <p class="w__600">Desi Menu</p>
+            </div>
+
+            <div class="item notActive flex">
+              <span class="img__container">
+                <img src="imgs/donat.png" alt="donat" />
+              </span>
+              <p class="w__600">Desserts</p>
+            </div>
+          </div>
+
+          <div class="delivery__wrapper-right relative">
+            <div class="bg__img absolute">
+              <img src="imgs/Decore2.png" alt="Decore" />
+            </div>
+
+            <div class="bg__img2 absolute">
+              <img src="imgs/Decor.png" alt="Decore" />
+            </div>
+            <div class="delivery__dots absolute">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="flex wrapper">
+              <div class="delivery__wrapper-right-content">
+                <div class="flex">
+                  <p class="w__400">Faster Food Delivery Service</p>
+                  <img
+                    src="imgs/delivery-man 1.png"
+                    alt="man"
+                  />
+                </div>
+
+                <h2>Get delivered while it is still hot.</h2>
+                <p class="w__500 desc">
+                  Bring together your discussions memberships <br />
+                  and content. Start your 7-day free trial.
+                </p>
+
+                <button class="btn sec__btn w__500">GET STARTED</button>
+              </div>
+
+              <div class="cup__img absolute">
+                <img src="imgs/Coffee Cup.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= end delivery section ===== -->
+
+    <!-- ======= start menu section ===== -->
+    <section class="menu relative no__reapet section__padding">
+      <div class="bg__image absolute">
+        <img src="imgs/Decore1.png" alt="decore" />
+      </div>
+      <div class="container">
+        <div class="section__heading">
+          <p class="w__700">Popular Menu</p>
+          <h2>Amazing Food Served With Delicacy</h2>
+        </div>
+
+        <div class="menu__container no__reapet flex j_between">
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-1.png" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Dishim with Fries and Sause</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$7.10</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-2.png" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Chicken Hot Wings</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$6.40</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-3.png" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Samosas with Green Chatni</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$4.80</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-4.png" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Sweet Sawaiyan</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$5.10</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-5.png" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Fried Raw Fish</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$3.60</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="box">
+            <div class="img__box">
+              <img src="imgs/Dish-6" alt="Dish" />
+            </div>
+            <img src="imgs/Rating.png" alt="rating" />
+            <p class="meal__name w__600">Brakefast with Half Fried Egg</p>
+            <p class="meal__info w__400">
+              Lorem Ipsum Lorem Ipsum is simply <br />
+              and dummy text of the printing.
+            </p>
+            <div class="box__footer j_between flex">
+              <p class="meal__price w__500">$6.40</p>
+
+              <div class="box__footer-img">
+                <img
+                  src="imgs/empty heart.png"
+                  class="heart"
+                  alt="heart"
+                />
+                <img
+                  src="imgs/share.png"
+                  class="share"
+                  alt="share"
+                />
+              </div>
+            </div>
+          </div>
+
+          <button class="w__500 flex menu__btn btn">
+            See All Menu
+            <img src="imgs/icon.png" alt="arrow" />
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ======= end menu section ===== -->
+
+    <!-- ======= start app section ===== -->
+    <section class="app">
+      <div class="container">
+        <div class="app__container j_even flex">
+          <div class="app__container-img relative">
+            <img
+              src="imgs/Decore1.png"
+              class="Decore absolute"
+              alt="Decore"
+            />
+            <img
+              src="imgs/Mobile.png"
+              class="app__img"
+              alt="app"
+            />
+          </div>
+          <div class="app__container-content">
+            <div class="section__heading text__left">
+              <p class="w__700">Download Our App</p>
+              <h2>
+                It’s all here. <br />
+                All in one app.
+              </h2>
+            </div>
+            <p class="app__par w__400">
+              Discover local, on-demand delivery or Pickup from restaurants,
+              nearby grocery and convenience stores, and more.
+            </p>
+
+            <div class="app__download flex">
+              <div class="app__download-container j_center flex">
+                <img src="imgs/Apple logo.png" alt="apple logo" />
+                <div class="content">
+                  <span class="w__400">Download on the</span>
+                  <p class="w__700">App Store</p>
+                </div>
+              </div>
+
+              <div class="app__download-container flex">
+                <img
+                  src="imgs/Google Play logo.png"
+                  alt="google play"
+                />
+
+                <div class="content">
+                  <span class="w__400">GET IT ON</span>
+                  <p class="w__700">Google Play</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ======= end app section ===== -->
+
+    <!-- ======= start Testimonial section ===== -->
+    <div class="testimonial">
+      <div class="container">
+        <div class="section__heading">
+          <p class="w__700">Testimonial</p>
+          <h2>What they saying</h2>
+          <img src="imgs/Shape.png" alt="line" />
+        </div>
+
+        <div class="testi__container j_center flex">
+          <div class="testi__box flex">
+            <img
+              src="imgs/person2.png"
+              class="person__img"
+              alt="person"
+            />
+            <div class="testi__info">
+              <p class="name w__500">Natasha Malik</p>
+              <p class="country w__400">California</p>
+              <img src="imgs/Rating.png" alt="rating" />
+              <q class="capital w__400">
+                Him rendered may attended concerns jennings reserved now.
+                <span>Sympathize</span> did now preference unpleasing mrs few.
+                Mrs for <span> hour game</span> room want are fond dare. For
+                detract charmed add talking age. Shy
+                <span> resolution instrument </span>
+                unreserved man few mr at discretion reasonable. Age out full
+                gate bed day lose.
+              </q>
+            </div>
+          </div>
+
+          <div class="testi__box flex">
+            <img
+              src="imgs/person1.png"
+              class="person__img"
+              alt="person"
+            />
+            <div class="testi__info">
+              <p class="name w__500">AR Shakir</p>
+              <p class="country w__400">Arizona</p>
+              <img src="imgs/Rating.png" alt="rating" />
+              <q class="capital w__400">
+                Out believe has request not how comfort evident. Up
+                <span>delight cousins</span> we feeling minutes. Genius has
+                looked end piqued spring. Down has rose feel find man. Learning
+                day desirous informed expenses material returned six the. She
+                <span> enabled</span> invited exposed him another.
+                <span>Reasonably conviction</span> solicitude me mr at
+                discretion reasonable. Age out full gate bed day lose.
+              </q>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ======= end Testimonial section ===== -->
+
+    <!-- ======= start footer section ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="discount relative">
+          <p class="w__700 discount__header capital">Get special Discounts</p>
+          <img
+            src="imgs/Shape1.png"
+            class="relative"
+            alt="line"
+          />
+          <p class="discount__paragraph w__600 capital">
+            Input email address and complete your subscription to get our
+            special offer.
+          </p>
+          <div class="input j_between flex">
+            <input
+              class="w__400"
+              type="email"
+              placeholder="shakir260@gmail.com"
+            />
+            <button class="w__500 btn input__btn">Subscribe</button>
+          </div>
+        </div>
+
+        <div class="footer__content j_between flex">
+          <div class="footer__box footer__logo">
+            <img
+              src="imgs/footer logo.png"
+              class="logo"
+              alt="logo"
+            />
+            <img
+              src="/imgs/Social media.png"
+              alt="Social links"
+            />
+          </div>
+
+          <div class="footer__box">
+            <h4 class="w__700">Contact</h4>
+            <ul class="contact">
+              <li class="flex">
+                <img src="imgs/location.png" alt="location" />
+                F1 - 320 Jeff Heights, Main Blvd, <br />
+                Gulberg, Lahore, Pakistan
+              </li>
+
+              <li class="flex">
+                <img src="imgs/SMS.png" alt="sms" />
+                +92 - 300 - 115 - 222 -444
+              </li>
+
+              <li class="flex">
+                <img src="imgs/call.png" alt="contact" />
+                support@yannal.com
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__box">
+            <h4 class="w__700">Support</h4>
+            <ul>
+              <li>Faq</li>
+              <li>Shipping & Returns</li>
+              <li>Contact Us</li>
+              <li>Our Partners</li>
+            </ul>
+          </div>
+
+          <div class="footer__box">
+            <h4 class="w__700">Info</h4>
+            <ul>
+              <li>Dates</li>
+              <li>Parties</li>
+              <li>Brithdays</li>
+              <li>Menu</li>
+            </ul>
+          </div>
+        </div>
+        <p class="copright w__400">©2021 Yannal Resturant</p>
+      </div>
+    </footer>
+    <!-- ======= end footer section ===== -->
+  </body>
+</html>
